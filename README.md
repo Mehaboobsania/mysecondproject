@@ -1,4 +1,4 @@
-﻿# mysecondproject
+# mysecondproject
 
 My second Git project, created while learning DevOps / Git workflows.
 
